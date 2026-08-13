@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Catálogo de anillos en plata italiana - Pietra Pregiata">
+<title>Pietra Pregiata | Catálogo de Anillos</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Animación suave al cargar la página */
+  body {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  }
+  body.loaded {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+  <div id="preloader">
+  <div class="loader-content">
+    <img src="Logo.png" alt="Pietra Pregiata" class="loader-logo">
+    <div class="spinner"></div>
+  </div>
+</div>
+<header>
+  
+  <div class="hero">
+    <div class="logo">
+      <img src="Logo.png" alt="Pietra Pregiata - Encuentra tu sencillez y vuélvelo extravagante" style="max-width: 280px; height: auto;">
+    </div>
+    <h1>Anillos que cuentan historias</h1>
+    <p>Catálogo de anillos en plata italiana. Elegí tu modelo, consultá el talle disponible y hacé tu pedido.</p>
+    <a class="cta" href="#catalogo">Ver catálogo</a>
+  </div>
+</header>
+
+<section class="info">
+  <div class="info-grid">
+    <div class="info-item"><strong>✨ Ajuste de talle</strong><span>Cualquier anillo puede ajustarse al talle que necesites con un costo adicional de Gs. 30.000.</span></div>
+    <div class="info-item"><strong>🎁 Incluye</strong><span>Cajita tipo bolsa, notita “te amo” y 1 acta de promesa.</span></div>
+    <div class="info-item"><strong>📦 Envíos</strong><span>Delivery y envíos no están incluidos. El costo depende de la ciudad y el destino.</span></div>
+  </div>
+</section>
+
+<main class="catalog" id="catalogo">
+  <h2 class="section-title">Colección de anillos</h2>
+  <p class="section-sub">Modelos disponibles según el catálogo proporcionado.</p>
+  <div class="grid">
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_004.jpg" alt="Anillo modelo 2" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 02</h3>
+          <div class="price">Gs. 210.000</div>
+          <div class="sizes">Talles: 17, 19</div>
+          <button class="buy" onclick="consultar('Modelo 02')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_007.jpg" alt="Anillo modelo 3" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 03</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 15</div>
+          <button class="buy" onclick="consultar('Modelo 03')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_012.jpg" alt="Anillo modelo 4" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 04</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 04')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_015.jpg" alt="Anillo modelo 5" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 05</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 16, 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 05')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_019.jpg" alt="Anillo modelo 6" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 06</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 19</div>
+          <button class="buy" onclick="consultar('Modelo 06')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_023.jpg" alt="Anillo modelo 7" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 07</h3>
+          <div class="price">Gs. 190.000</div>
+          <div class="sizes">Talles: 18, 19</div>
+          <button class="buy" onclick="consultar('Modelo 07')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_026.jpg" alt="Anillo modelo 8" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 08</h3>
+          <div class="price">Gs. 180.000</div>
+          <div class="sizes">Talles: 18</div>
+          <button class="buy" onclick="consultar('Modelo 08')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_029.jpg" alt="Anillo modelo 9" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 09</h3>
+          <div class="price">Gs. 138.000</div>
+          <div class="sizes">Talles: 18</div>
+          <button class="buy" onclick="consultar('Modelo 09')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_032.jpg" alt="Anillo modelo 10" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 10</h3>
+          <div class="price">Gs. 180.000</div>
+          <div class="sizes">Talles: 18</div>
+          <button class="buy" onclick="consultar('Modelo 10')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_036.jpg" alt="Anillo modelo 11" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 11</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 16, 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 11')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_040.jpg" alt="Anillo modelo 12" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 12</h3>
+          <div class="price">Gs. 150.000</div>
+          <div class="sizes">Talles: 16</div>
+          <button class="buy" onclick="consultar('Modelo 12')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_045.jpg" alt="Anillo modelo 13" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 13</h3>
+          <div class="price">Gs. 180.000</div>
+          <div class="sizes">Talles: 16, 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 13')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_049.jpg" alt="Anillo modelo 14" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 14</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 16, 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 14')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_053.jpg" alt="Anillo modelo 15" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 15</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 16</div>
+          <button class="buy" onclick="consultar('Modelo 15')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_058.jpg" alt="Anillo modelo 16" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 16</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 16')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_062.jpg" alt="Anillo modelo 17" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 17</h3>
+          <div class="price">Gs. 159.000</div>
+          <div class="sizes">Talles: 16, 17</div>
+          <button class="buy" onclick="consultar('Modelo 17')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_066.jpg" alt="Anillo modelo 18" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 18</h3>
+          <div class="price">Gs. 180.000</div>
+          <div class="sizes">Talles: 16, 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 18')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_071.jpg" alt="Anillo modelo 19" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 19</h3>
+          <div class="price">Gs. 180.000</div>
+          <div class="sizes">Talles: 16, 17</div>
+          <button class="buy" onclick="consultar('Modelo 19')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_075.jpg" alt="Anillo modelo 20" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 20</h3>
+          <div class="price">Gs. 135.000</div>
+          <div class="sizes">Talles: 16, 17, 18</div>
+          <button class="buy" onclick="consultar('Modelo 20')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_079.jpg" alt="Anillo modelo 21" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 21</h3>
+          <div class="price">Gs. 185.000</div>
+          <div class="sizes">Talles: 16</div>
+          <button class="buy" onclick="consultar('Modelo 21')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_082.jpg" alt="Anillo modelo 22" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 22</h3>
+          <div class="price">Gs. 250.000</div>
+          <div class="sizes">Talles: 17,5</div>
+          <button class="buy" onclick="consultar('Modelo 22')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_085.jpg" alt="Anillo modelo 23" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 23</h3>
+          <div class="price">Gs. 160.000</div>
+          <div class="sizes">Talles: 17</div>
+          <button class="buy" onclick="consultar('Modelo 23')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_089.jpg" alt="Anillo modelo 24" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 24</h3>
+          <div class="price">Gs. 160.000</div>
+          <div class="sizes">Talles: 18,5</div>
+          <button class="buy" onclick="consultar('Modelo 24')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_093.jpg" alt="Anillo modelo 25" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 25</h3>
+          <div class="price">Gs. 270.000</div>
+          <div class="sizes">Talles: 18</div>
+          <button class="buy" onclick="consultar('Modelo 25')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_097.jpg" alt="Anillo modelo 26" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 26</h3>
+          <div class="price">Gs. 230.000</div>
+          <div class="sizes">Talles: 17</div>
+          <button class="buy" onclick="consultar('Modelo 26')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_100.jpg" alt="Anillo modelo 27" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 27</h3>
+          <div class="price">Gs. 250.000</div>
+          <div class="sizes">Talles: 19</div>
+          <button class="buy" onclick="consultar('Modelo 27')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_102.jpg" alt="Anillo modelo 28" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 28</h3>
+          <div class="price">Gs. 150.000</div>
+          <div class="sizes">Talles: 16</div>
+          <button class="buy" onclick="consultar('Modelo 28')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_104.jpg" alt="Anillo modelo 29" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 29</h3>
+          <div class="price">Gs. 160.000</div>
+          <div class="sizes">Talles: 19</div>
+          <button class="buy" onclick="consultar('Modelo 29')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_107.jpg" alt="Anillo modelo 30" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 30</h3>
+          <div class="price">Gs. 150.000</div>
+          <div class="sizes">Talles: 17</div>
+          <button class="buy" onclick="consultar('Modelo 30')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+      <article class="card">
+        <div class="image-wrap">
+          <img src="productos/producto_110.jpg" alt="Anillo modelo 31" loading="lazy">
+          <span class="badge">Plata italiana</span>
+        </div>
+        <div class="card-body">
+          <h3>Modelo 31</h3>
+          <div class="price">Gs. 220.000</div>
+          <div class="sizes">Talles: 17</div>
+          <button class="buy" onclick="consultar('Modelo 31')">Consultar por WhatsApp</button>
+        </div>
+      </article>
+    
+  </div>
+</main>
+
+<footer>
+  <img src="Logo.png" alt="Pietra Pregiata Logo" style="max-width: 200px; height: auto; margin-bottom: 10px;">
+  <p>Pedidos del día: abonando la totalidad antes de las 15:00 hs.</p>
+  <p>Señas desde el 50%. En caso de cancelación, la seña no es reembolsable.</p>
+  <p class="note">Los horarios y rutas de las transportadoras son gestionados por empresas ajenas.</p>
+</footer>
+
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    document.body.classList.add('loaded');
+  });
+</script>
+<script src="script.js"></script>
+</body>
+</html>
