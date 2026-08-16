@@ -1,14 +1,21 @@
-function consultar(modelo) {
-  const telefono = "595XXXXXXXXX";
-  const mensaje = encodeURIComponent("Hola, quiero consultar por el " + modelo + " del catálogo de Pietra Pregiata.");
-  window.open("https://wa.me/" + telefono + "?text=" + mensaje, "_blank");
-}
+// Mostrar animación de carga y entrada de la página
 window.addEventListener('load', () => {
   const preloader = document.getElementById('preloader');
+  
+  // Oculta el preloader tras un breve tiempo
   if (preloader) {
-    // CAMBIO: Aumentamos a 1200 ms (1.2 segundos) de espera
     setTimeout(() => {
       preloader.classList.add('hidden');
-    }, 1200);
+    }, 1000);
   }
+
+  // Activa la animación suave de entrada del cuerpo
+  document.body.classList.add('loaded');
 });
+
+// Función para abrir la consulta directa por WhatsApp
+function consultar(modelo) {
+  const telefono = "595900000000"; // Reemplaza con tu número de WhatsApp real (con código de país)
+  const mensaje = encodeURIComponent(`¡Hola! Me encantó el ${modelo} de Plata Italiana. ¿Tienen disponibilidad?`);
+  window.open(`https://wa.me/${telefono}?text=${mensaje}`, '_blank');
+}
